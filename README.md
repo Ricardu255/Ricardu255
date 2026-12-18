@@ -1,7 +1,6 @@
 # Hi, I'm Ricardu255 👋
 
 
----
 
 ## 🛠️ Tech Stack
 
