@@ -1,6 +1,5 @@
 # Hi, I'm Ricardu255 👋
 
-<p>AI Agent | Backend | Test Development</p>
 
 ---
 
