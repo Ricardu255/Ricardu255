@@ -26,16 +26,6 @@
 
 
 
-
-
-
-## 📌 About Me
-
-- 🔭 Focus on AI Agent, building applications based on LLM
-- 🧱 Familiar with backend service development and automated testing
-- 💻 Main languages: Java & Python
-- 🤝 Welcome technical discussions
-
 ---
 
 ## 📫 Reach me
