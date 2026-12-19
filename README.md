@@ -27,9 +27,8 @@
 ## 📈 Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ricardu255&bg_color=F0FFF4&color=4A5568&line=38B2AC&point=4FD1C5&area=true&hide_border=true" alt="Ricardu255's Contribution Graph" />
+  <img src="https://github-readme-activity-graph.cyclic.app/graph?username=Ricardu255&bg_color=F0FFF4&color=4A5568&line=38B2AC&point=4FD1C5&area=true&hide_border=true" alt="Ricardu255's Contribution Graph" />
 </p>
-
 ---
 
 ## 📫 Reach me
