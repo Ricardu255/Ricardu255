@@ -29,7 +29,7 @@
 <p align="center">
   <img src="./contribution.svg" alt="Ricardu255's Contribution Graph" />
 </p>
----
+
 
 ## 📫 Reach me
 
