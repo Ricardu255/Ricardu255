@@ -1,6 +1,4 @@
-# Hi, I'm Ricardu255 👋
-
-
+### Hi, I'm Ricardu255 👋
 
 ## 🛠️ Tech Stack
 
@@ -17,15 +15,27 @@
 </p>
 
 ---
+
 ## 📊 GitHub Stats
+
 <p align="center">
-<img src="https://github-stats.ubrong.com/api/top-langs/?username=Ricardu255&layout=compact&langs_count=6&hide_border=true" />
+  <img src="https://github-stats.ubrong.com/api/top-langs/?username=Ricardu255&layout=compact&langs_count=6&hide_border=true" />
 </p>
 
+---
 
+## 📈 Contribution Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ricardu255&bg_color=F0FFF4&color=4A5568&line=38B2AC&point=4FD1C5&area=true&hide_border=true" alt="Ricardu255's Contribution Graph" />
+</p>
 
 ---
 
 ## 📫 Reach me
 
-GitHub: [@Ricardu255](https://github.com/Ricardu255)
+<p align="center">
+  <a href="mailto:2513505264@qq.com">
+    <img alt="QQ Mail" src="https://img.shields.io/badge/QQ邮箱-2513505264%40qq.com-%23EB1923?style=for-the-badge&logo=tencentqq&logoColor=white">
+  </a>
+</p>
