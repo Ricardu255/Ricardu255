@@ -19,7 +19,7 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-stats.ubrong.com/api/top-langs/?username=Ricardu255&layout=compact&langs_count=6&hide_border=true" />
+  <img src="https://github-stats.ubrong.com/api/top-langs/?username=Ricardu255&layout=compact&langs_count=6&hide_border=true" alt="Ricardu255's Top Languages" />
 </p>
 
 ---
@@ -27,9 +27,14 @@
 ## 📈 Contribution Graph
 
 <p align="center">
-  <img src="./contribution.svg" alt="Ricardu255's Contribution Graph" />
+  <img src="https://ghchart.rshah.org/38B2AC/Ricardu255" alt="Ricardu255's Contribution Graph" />
 </p>
 
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Ricardu255&hide_border=true&background=F0FFF4&ring=38B2AC&fire=4FD1C5&currStreakLabel=4A5568&sideLabels=4A5568&dates=4A5568" alt="Ricardu255's GitHub Streak" />
+</p>
+
+---
 
 ## 📫 Reach me
 
