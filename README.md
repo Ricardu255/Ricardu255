@@ -26,10 +26,4 @@ Backend development with Java & Python · Spring Boot · Kafka · Redis · MySQL
 
 <img src="https://ghchart.rshah.org/38B2AC/Ricardu255" alt="Ricardu255's Contribution Graph" />
 
-## 📫 Reach me
 
-<a href="mailto:2513505264@qq.com">
-  <img alt="QQ Mail" src="https://img.shields.io/badge/QQ邮箱-2513505264%40qq.com-%23EB1923?style=for-the-badge&logo=tencentqq&logoColor=white">
-</a>
-
-</div>
