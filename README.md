@@ -1,5 +1,7 @@
 <p>
-  <img src="./assets/night.svg" width="100%" alt="Hi, I’m Ricardu255. Backend development, AI agents and test automation.">
+  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3ARicardu255+-user%3ARicardu255&amp;type=pullrequests" title="One star per public PR merged outside my own repositories">
+    <img src="https://raw.githubusercontent.com/Ricardu255/Ricardu255/output/night.svg" width="100%" alt="Hi, I’m Ricardu255. Backend development, AI agents and test automation. View my merged pull requests.">
+  </a>
 </p>
 
 ## Open Source Contributions
