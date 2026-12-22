@@ -24,6 +24,11 @@
 
 `Java` `Python` `Spring Boot` `MySQL` `Redis` `Kafka` `Linux` `Maven` `Git`
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ricardu255/Ricardu255/output/snake-dark.svg">
+  <img width="100%" alt="A lavender snake moving through my GitHub contributions" src="https://raw.githubusercontent.com/Ricardu255/Ricardu255/output/snake.svg">
+</picture>
+
 <p align="center">
   <em>Still learning, still building, one&nbsp;contribution&nbsp;at&nbsp;a&nbsp;time.</em><br>
   <sub>仍在学习，仍在创造，一次贡献，一点成长。</sub>
