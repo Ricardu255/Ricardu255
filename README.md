@@ -4,7 +4,7 @@
 
 ## Open Source Contributions
 
-<img align="right" width="46%" src="./assets/workbench.png" alt="A silver-haired dragon waving from her desk next to a sleeping cat">
+<img align="right" width="35%" src="./assets/workbench.png" alt="A silver-haired dragon waving from her desk next to a sleeping cat">
 
 <sub>Click a project for my PRs.</sub>
 
