@@ -1,29 +1,30 @@
-### Hi, I'm Ricardu255 👋
-
-<div align="center">
-
-Backend development with Java & Python · Spring Boot · Kafka · Redis · MySQL
-
-## 🛠️ Tech Stack
-
 <p>
-  <img alt="Java" src="https://img.shields.io/badge/Java-%23f89820?style=for-the-badge&logo=openjdk&logoColor=white">
-  <img alt="Spring Boot" src="https://img.shields.io/badge/SpringBoot-%236DB33F?style=for-the-badge&logo=springboot&logoColor=white">
-  <img alt="Python" src="https://img.shields.io/badge/Python-%233776AB?style=for-the-badge&logo=python&logoColor=white">
-  <img alt="Linux" src="https://img.shields.io/badge/Linux-%23FCC624?style=for-the-badge&logo=linux&logoColor=black">
-  <img alt="Kafka" src="https://img.shields.io/badge/Kafka-%23231F20?style=for-the-badge&logo=apachekafka&logoColor=white">
-  <img alt="Redis" src="https://img.shields.io/badge/Redis-%23DC382D?style=for-the-badge&logo=redis&logoColor=white">
-  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-%234479A1?style=for-the-badge&logo=mysql&logoColor=white">
-  <img alt="Maven" src="https://img.shields.io/badge/Maven-%23C71A36?style=for-the-badge&logo=apachemaven&logoColor=white">
-  <img alt="Git" src="https://img.shields.io/badge/Git-%23F05032?style=for-the-badge&logo=git&logoColor=white">
+  <img src="./assets/night.svg" width="100%" alt="Hi, I’m Ricardu255. Backend development, AI agents and test automation.">
 </p>
 
-## 📊 GitHub Stats
+## Open Source Contributions
 
-<img src="https://github-stats.ubrong.com/api/top-langs/?username=Ricardu255&layout=compact&langs_count=6&hide_border=true" alt="Ricardu255's Top Languages" />
+<img align="right" width="46%" src="./assets/workbench.png" alt="A silver-haired dragon waving from her desk next to a sleeping cat">
 
-## 📈 Contribution Graph
+<sub>Click a project for my PRs.</sub>
 
-<img src="https://ghchart.rshah.org/38B2AC/Ricardu255" alt="Ricardu255's Contribution Graph" />
+<img src="./assets/merge.svg" width="18" alt=""> **[AgentTeams](https://github.com/agentscope-ai/AgentTeams/pulls?q=is%3Apr+author%3ARicardu255)**<br>
+  AI team collaboration
 
+<img src="./assets/terminal.svg" width="18" alt=""> **[Qwen Code](https://github.com/QwenLM/qwen-code/pulls?q=is%3Apr+author%3ARicardu255)**<br>
+  Coding agent for the terminal
 
+<img src="./assets/coffee.svg" width="18" alt=""> **[AgentScope Java](https://github.com/agentscope-ai/agentscope-java/pulls?q=is%3Apr+author%3ARicardu255)**<br>
+  Java framework for AI agents
+
+<img src="./assets/leaf.svg" width="18" alt=""> **[DeerFlow](https://github.com/bytedance/deer-flow/pulls?q=is%3Apr+author%3ARicardu255)**<br>
+  Research and coding agents
+
+## Tools I use
+
+`Java` `Python` `Spring Boot` `MySQL` `Redis` `Kafka` `Linux` `Maven` `Git`
+
+<p align="center">
+  <em>Still learning, still building, one&nbsp;contribution&nbsp;at&nbsp;a&nbsp;time.</em><br>
+  <sub>仍在学习，仍在创造，一次贡献，一点成长。</sub>
+</p>
