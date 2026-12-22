@@ -8,16 +8,16 @@
 
 <sub>Click a project for my PRs.</sub>
 
-<img src="./assets/merge.svg" width="18" alt=""> **[AgentTeams](https://github.com/agentscope-ai/AgentTeams/pulls?q=is%3Apr+author%3ARicardu255)**<br>
+<img src="./assets/merge.svg" width="18" align="absmiddle" alt=""> <a href="https://github.com/agentscope-ai/AgentTeams/pulls?q=is%3Apr+author%3ARicardu255" title="View my AgentTeams pull requests"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/labels/agent-teams-dark.svg"><img src="./assets/labels/agent-teams.svg" alt="AgentTeams" align="absmiddle"></picture></a><br>
   AI team collaboration
 
-<img src="./assets/terminal.svg" width="18" alt=""> **[Qwen Code](https://github.com/QwenLM/qwen-code/pulls?q=is%3Apr+author%3ARicardu255)**<br>
+<img src="./assets/terminal.svg" width="18" align="absmiddle" alt=""> <a href="https://github.com/QwenLM/qwen-code/pulls?q=is%3Apr+author%3ARicardu255" title="View my Qwen Code pull requests"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/labels/qwen-code-dark.svg"><img src="./assets/labels/qwen-code.svg" alt="Qwen Code" align="absmiddle"></picture></a><br>
   Coding agent for the terminal
 
-<img src="./assets/coffee.svg" width="18" alt=""> **[AgentScope Java](https://github.com/agentscope-ai/agentscope-java/pulls?q=is%3Apr+author%3ARicardu255)**<br>
+<img src="./assets/coffee.svg" width="18" align="absmiddle" alt=""> <a href="https://github.com/agentscope-ai/agentscope-java/pulls?q=is%3Apr+author%3ARicardu255" title="View my AgentScope Java pull requests"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/labels/agentscope-java-dark.svg"><img src="./assets/labels/agentscope-java.svg" alt="AgentScope Java" align="absmiddle"></picture></a><br>
   Java framework for AI agents
 
-<img src="./assets/leaf.svg" width="18" alt=""> **[DeerFlow](https://github.com/bytedance/deer-flow/pulls?q=is%3Apr+author%3ARicardu255)**<br>
+<img src="./assets/leaf.svg" width="18" align="absmiddle" alt=""> <a href="https://github.com/bytedance/deer-flow/pulls?q=is%3Apr+author%3ARicardu255" title="View my DeerFlow pull requests"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/labels/deer-flow-dark.svg"><img src="./assets/labels/deer-flow.svg" alt="DeerFlow" align="absmiddle"></picture></a><br>
   Research and coding agents
 
 ## Tools I use
