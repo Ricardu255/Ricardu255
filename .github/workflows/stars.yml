@@ -2,8 +2,11 @@ name: Merge stars
 
 on:
   schedule:
-    # 05:07, 08:07, 17:07 and 19:07 in Shanghai (UTC+8).
-    - cron: '7 0,9,11,21 * * *'
+    # Shanghai (UTC+8) changes at 05:00, 08:00, 17:00 and 19:00.
+    # Recheck after 30 and 60 minutes in case a scheduled run is delayed or dropped.
+    # The renderer uses the actual run time and unchanged banners are never pushed.
+    - cron: '7,37 0,9,11,21 * * *'
+    - cron: '7 1,10,12,22 * * *'
   workflow_dispatch:
   push:
     branches: [main]
