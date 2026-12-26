@@ -2,6 +2,7 @@
 import json
 import random
 import sys
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from xml.etree import ElementTree
 
@@ -25,23 +26,33 @@ def positions():
                 yield x, y
 
 
-def render(template, result):
+def phase_for(hour):
+    if 5 <= hour < 8:
+        return "dawn"
+    if 8 <= hour < 17:
+        return "day"
+    if 17 <= hour < 19:
+        return "dusk"
+    return "night"
+
+
+def render(template, result, phase="night"):
     count = result.get("total_count")
     if result.get("incomplete_results") is not False or type(count) is not int or count < 0:
         raise ValueError("Incomplete GitHub search. Keeping the previous sky.")
 
     layers = [f'<g id="merge-stars" data-count="{count}" shape-rendering="crispEdges">']
-    if count >= 30:
-        points = " ".join(f"{x},{y}" for x, y in FIRST[:7])
+    if count >= 4:
+        points = " ".join(f"{x},{y}" for x, y in FIRST[:4])
         layers.append(f'<polyline points="{points}" fill="none" stroke="#dbbcff" '
-                      'stroke-width=".6" stroke-dasharray="1 2" opacity=".6"/>')
+                      'stroke-width=".7" stroke-dasharray="1.5 1" opacity=".8" shape-rendering="geometricPrecision"/>')
     sky = positions()
     for n in range(1, count + 1):
         x, y = next(sky)
-        gold = n % 10 == 0
+        gold = n == 5 or n % 10 == 0
         color = "#ffcf59" if gold else "#cfabff"
-        r = 4 if n <= 10 else 3 if gold else 2
-        if gold and n <= 100:
+        r = 5 if n == 5 else 4 if n <= 10 else 3 if gold else 2
+        if gold and 10 <= n <= 100:
             layers.append(f'<circle cx="{x}" cy="{y}" r="{r + 2}" fill="#ffcf70" opacity=".18"/>')
         if n > 100 or (n > 30 and not gold and n % 3):
             shape = f'<rect width="1" height="1" fill="{color}"/>'
@@ -55,10 +66,12 @@ def render(template, result):
     if template.count(marker) != 1:
         raise ValueError("Missing or duplicate star layer")
     svg = template.replace(marker, "\n".join(layers))
+    svg = svg.replace('data-phase="night"', f'data-phase="{phase}"')
     ElementTree.fromstring(svg)
     return svg
 
 
 if __name__ == "__main__":
     source = Path("assets/night.svg").read_text(encoding="utf-8")
-    sys.stdout.buffer.write(render(source, json.load(sys.stdin)).encode("utf-8"))
+    hour = datetime.now(timezone(timedelta(hours=8))).hour
+    sys.stdout.buffer.write(render(source, json.load(sys.stdin), phase_for(hour)).encode("utf-8"))

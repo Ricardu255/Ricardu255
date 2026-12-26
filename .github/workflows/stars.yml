@@ -2,7 +2,8 @@ name: Merge stars
 
 on:
   schedule:
-    - cron: '37 0 * * *'
+    # 05:07, 08:07, 17:07 and 19:07 in Shanghai (UTC+8).
+    - cron: '7 0,9,11,21 * * *'
   workflow_dispatch:
   push:
     branches: [main]
