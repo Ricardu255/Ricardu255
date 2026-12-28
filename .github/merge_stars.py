@@ -2,7 +2,6 @@
 import json
 import random
 import sys
-from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from xml.etree import ElementTree
 
@@ -26,17 +25,7 @@ def positions():
                 yield x, y
 
 
-def phase_for(hour):
-    if 5 <= hour < 8:
-        return "dawn"
-    if 8 <= hour < 17:
-        return "day"
-    if 17 <= hour < 19:
-        return "dusk"
-    return "night"
-
-
-def render(template, result, phase="night"):
+def render(template, result):
     count = result.get("total_count")
     if result.get("incomplete_results") is not False or type(count) is not int or count < 0:
         raise ValueError("Incomplete GitHub search. Keeping the previous sky.")
@@ -66,12 +55,10 @@ def render(template, result, phase="night"):
     if template.count(marker) != 1:
         raise ValueError("Missing or duplicate star layer")
     svg = template.replace(marker, "\n".join(layers))
-    svg = svg.replace('data-phase="night"', f'data-phase="{phase}"')
     ElementTree.fromstring(svg)
     return svg
 
 
 if __name__ == "__main__":
     source = Path("assets/night.svg").read_text(encoding="utf-8")
-    hour = datetime.now(timezone(timedelta(hours=8))).hour
-    sys.stdout.buffer.write(render(source, json.load(sys.stdin), phase_for(hour)).encode("utf-8"))
+    sys.stdout.buffer.write(render(source, json.load(sys.stdin)).encode("utf-8"))
