@@ -4,7 +4,7 @@
   </a>
 </p>
 
-## Open Source Contributions
+## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/labels/contributions-dark.svg"><img src="./assets/labels/contributions.svg" alt="Open Source Contributions" align="absmiddle"></picture>
 
 <sub>Click a project for PRs, the sky for merges.</sub>
 
@@ -22,7 +22,7 @@
 <img src="./assets/leaf.svg" width="18" align="absmiddle" alt=""> <a href="https://github.com/bytedance/deer-flow/pulls?q=is%3Apr+author%3ARicardu255" title="View my DeerFlow pull requests"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/labels/deer-flow-dark.svg"><img src="./assets/labels/deer-flow.svg" alt="DeerFlow" align="absmiddle"></picture></a><br>
   Research and coding agents
 
-## Tools I use
+## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/labels/tools-dark.svg"><img src="./assets/labels/tools.svg" alt="Tools I use" align="absmiddle"></picture>
 
 `Java` `Python` `Spring Boot` `MySQL` `Redis` `Kafka` `Linux` `Maven` `Git`
 
@@ -34,6 +34,6 @@
 <p><img src="./assets/riverfront.svg" width="100%" alt=""></p>
 
 <p align="center">
-  <em>Still learning, still building, one&nbsp;contribution&nbsp;at&nbsp;a&nbsp;time.</em><br>
-  <sub>仍在学习，仍在创造，一次贡献，一点成长。</sub>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/labels/motto-en-dark.svg"><img src="./assets/labels/motto-en.svg" alt="Still learning, still building, one contribution at a time." align="absmiddle"></picture><br>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/labels/motto-zh-dark.svg"><img src="./assets/labels/motto-zh.svg" alt="仍在学习，仍在创造，一次贡献，一点成长。" align="absmiddle"></picture>
 </p>
